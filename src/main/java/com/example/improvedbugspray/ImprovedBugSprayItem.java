@@ -47,8 +47,8 @@ public class ImprovedBugSprayItem extends Item {
         return InteractionResultHolder.consume(stack);
     }
 
-    @Override
-    public int getUseDuration(ItemStack stack) {
+       @Override
+    public int getUseDuration(ItemStack stack, LivingEntity entity) {
         return 72000;
     }
 
