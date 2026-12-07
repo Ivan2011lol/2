@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="improvedbugspray"
+version="${file.jarVersion}"
+displayName="Improved Bug Spray"
+description="An improved version of the ArPhEx Bug Spray: stronger, longer range, applies Necrosis."
+authors="you"
+
+[[dependencies.improvedbugspray]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.improvedbugspray]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"

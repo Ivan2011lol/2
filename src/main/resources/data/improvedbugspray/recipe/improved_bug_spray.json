@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    { "item": "arphex:bug_spray" },
+    { "item": "arphex:abyssal_crystal" },
+    { "item": "arphex:necrotic_fang" }
+  ],
+  "result": {
+    "id": "improvedbugspray:improved_bug_spray",
+    "count": 1
+  }
+}
